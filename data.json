@@ -1,0 +1,156 @@
+{
+  "tariffs": [
+    {
+      "id": "1v",
+      "name": "Смарт",
+      "operator": "МТС",
+      "service_type": "Мобильная связь",
+      "gb": 10,
+      "minutes": 500,
+      "price": 350,
+      "period": "В месяц"
+    },
+    {
+      "id": "2i",
+      "name": "Безлимит",
+      "operator": "Билайн",
+      "service_type": "Интернет",
+      "gb": -1,
+      "minutes": -1,
+      "price": 590,
+      "period": "В месяц"
+    },
+    {
+      "id": "3v",
+      "name": "Старт",
+      "operator": "Мегафон",
+      "service_type": "Мобильная связь",
+      "gb": 5,
+      "minutes": 200,
+      "price": 200,
+      "period": "В месяц"
+    },
+    {
+      "id": "4t",
+      "name": "Домашний",
+      "operator": "Tele2",
+      "service_type": "ТВ",
+      "gb": 0,
+      "minutes": 0,
+      "price": 150,
+      "period": "В месяц"
+    },
+    {
+      "id": "1i",
+      "name": "Гига",
+      "operator": "МТС",
+      "service_type": "Интернет",
+      "gb": 30,
+      "minutes": 0,
+      "price": 450,
+      "period": "В месяц"
+    },
+    {
+      "id": "1v",
+      "name": "",
+      "operator": "МТС",
+      "service_type": "Мобильная связь",
+      "gb": -1,
+      "minutes": -1,
+      "price": 0,
+      "period": "В месяц"
+    }
+  ],
+  "sales": [
+    {
+      "id": "ЧЕК-1782702144",
+      "tariff_name": "Смарт",
+      "operator": "МТС",
+      "service_type": "Мобильная связь",
+      "gb": 10,
+      "minutes": 500,
+      "price": 350,
+      "quantity": 1,
+      "total_price": 350,
+      "manager": "Иванов А.",
+      "sale_date": "2026-06-29",
+      "pay_type": "Наличные",
+      "status": "Неоплачено"
+    },
+    {
+      "id": "ЧЕК-1782702144",
+      "tariff_name": "Безлимит",
+      "operator": "Билайн",
+      "service_type": "Интернет",
+      "gb": -1,
+      "minutes": -1,
+      "price": 590,
+      "quantity": 2,
+      "total_price": 1180,
+      "manager": "Петров Б.",
+      "sale_date": "2026-06-29",
+      "pay_type": "Карта",
+      "status": "Оплачено"
+    },
+    {
+      "id": "ЧЕК-1782702144",
+      "tariff_name": "Старт",
+      "operator": "Мегафон",
+      "service_type": "Мобильная связь",
+      "gb": 5,
+      "minutes": 200,
+      "price": 200,
+      "quantity": 3,
+      "total_price": 600,
+      "manager": "Сидорова В.",
+      "sale_date": "2026-06-29",
+      "pay_type": "Наличные",
+      "status": "Оплачено"
+    },
+    {
+      "id": "ЧЕК-1782702144",
+      "tariff_name": "Домашний",
+      "operator": "Tele2",
+      "service_type": "ТВ",
+      "gb": 0,
+      "minutes": 0,
+      "price": 150,
+      "quantity": 1,
+      "total_price": 150,
+      "manager": "Иванов А.",
+      "sale_date": "2026-06-29",
+      "pay_type": "Карта",
+      "status": "Неоплачено"
+    },
+    {
+      "id": "ЧЕК-1782702144",
+      "tariff_name": "Гига",
+      "operator": "МТС",
+      "service_type": "Интернет",
+      "gb": 30,
+      "minutes": 0,
+      "price": 450,
+      "quantity": 2,
+      "total_price": 900,
+      "manager": "Петров Б.",
+      "sale_date": "2026-06-29",
+      "pay_type": "Наличные",
+      "status": "Оплачено"
+    },
+    {
+      "id": "ЧЕК-1782702293",
+      "tariff_name": "Смарт",
+      "operator": "МТС",
+      "service_type": "Мобильная связь",
+      "gb": 10,
+      "minutes": 500,
+      "price": 350,
+      "quantity": 1,
+      "total_price": 350,
+      "manager": "Иванов А.",
+      "sale_date": "2026-06-29",
+      "pay_type": "Наличные",
+      "status": "Оплачено"
+    }
+  ]
+}
